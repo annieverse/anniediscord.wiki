@@ -28,9 +28,31 @@ Fetching image from pixiv.
 # modmail  
 
 # Server  
-
+### joinEvent  
+AAU's Exclusive Command. 250 Artcoins fee will be deducted once joined the server event.  
+`USAGE: >join`
+### leaderboard  
+Displays server-specific leaderboard.  
+`USAGE: >lb`  
+### screenshare  
+Gives a link to screen share in the server.  
+`USAGE: >screenshare`  
+### serverInfo
+Displays info about the server.  
+`USAGE: >serverinfo`  
 # Shop  
-
+### buy  
+Buy any purchasable items in our shop!  
+`USAGE: >buy <ItemID/ItemName>`
+### convertArtcoins  
+Converts Artcoins into EXP at the rate of 1:8.  
+`USAGE: >cartcoin <Amount>`
+### gacha  
+Opens a Lucky Ticket and wins various exclusive rewards such as covers, badges, gifts, and even 5-star cards!  
+`USAGE: >gacha <Amount>`
+### shop
+Buy any purchasable items in our shop!  
+`USAGE: >shop`
 # User  
 
 # Social  
