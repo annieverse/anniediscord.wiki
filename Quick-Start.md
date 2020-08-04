@@ -13,4 +13,34 @@ Nowadays, having a dedicated leveling system seems like a must-have for every di
 
 You can check your artcoins balance by typing `<prefix>balance` or `<prefix>level` to check your current level.
 
+## 2.) Adds a Fancy Welcomer
+Greets your new member with Annie's Welcome Banner. This will be sent to target channel of your choice.
+### How to enable it
 
+* Type `<prefix>setconfig welcome_module`
+
+![Test](https://prnt.sc/ttr6fm)
+
+* Type `true`
+
+![Test](https://prnt.sc/ttr7d0)
+
+### How to set the greeting channel
+
+* Type `<prefix>setconfig welcome_channel`
+
+![Test](https://prnt.sc/ttrbiu)
+
+* Type the target channel by name/id/mention.
+
+![Test](https://prnt.sc/ttrcmr)
+
+### How to customize the message
+
+* Type `<prefix>setconfig welcome_text`
+
+![Test](https://prnt.sc/ttr8g0)
+
+* Type the message you wanted to be displayed in the welcomer (tips: Adds `{{guild}}` to display the guild name and `{{user}}` to mention the joined user).
+
+![Test](https://prnt.sc/ttr9rk)
