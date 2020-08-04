@@ -17,30 +17,24 @@ You can check your artcoins balance by typing `<prefix>balance` or `<prefix>leve
 Greets your new member with Annie's Welcome Banner. This will be sent to target channel of your choice.
 ### How to enable it
 
-* Type `<prefix>setconfig welcome_module`
+1. Type `<prefix>setconfig welcome_module`
 
-![Screenshot_1](https://user-images.githubusercontent.com/42025692/89285023-d9b31300-d679-11ea-9848-32db84bca373.png)
+2. Type `true`
 
-* Type `true`
-
-![Screenshot_2](https://user-images.githubusercontent.com/42025692/89285094-f94a3b80-d679-11ea-8267-16f696d2fabe.png)
+![Screenshot_7](https://user-images.githubusercontent.com/42025692/89285746-22b79700-d67b-11ea-9cf8-8435da7fa34f.png)
 
 ### How to set the greeting channel
 
-* Type `<prefix>setconfig welcome_channel`
+1. Type `<prefix>setconfig welcome_channel`
 
-![Screenshot_3](https://user-images.githubusercontent.com/42025692/89285172-1bdc5480-d67a-11ea-967b-19426962d4d9.png)
+2. Type the target channel by name/id/mention.
 
-* Type the target channel by name/id/mention.
-
-![Screenshot_4](https://user-images.githubusercontent.com/42025692/89285213-2d256100-d67a-11ea-9e77-563f516bfcb4.png)
+![Screenshot_8](https://user-images.githubusercontent.com/42025692/89285833-48dd3700-d67b-11ea-9b53-124a66e3a71c.png)
 
 ### How to customize the message
 
-* Type `<prefix>setconfig welcome_text`
+1. Type `<prefix>setconfig welcome_text`
 
-![Screenshot_5](https://user-images.githubusercontent.com/42025692/89285287-475f3f00-d67a-11ea-9374-3399608dc685.png)
+2. Type the message you wanted to be displayed in the welcomer (tips: add `{{guild}}` to display the guild name and `{{user}}` to mention the joined user).
 
-* Type the message you wanted to be displayed in the welcomer (tips: Adds `{{guild}}` to display the guild name and `{{user}}` to mention the joined user).
-
-![Screenshot_6](https://user-images.githubusercontent.com/42025692/89285357-65c53a80-d67a-11ea-9bb5-d54296d109b7.png)
+![Screenshot_9](https://user-images.githubusercontent.com/42025692/89285919-71fdc780-d67b-11ea-9674-b95e2bc5ba59.png)
