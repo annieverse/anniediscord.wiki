@@ -13,6 +13,8 @@ Nowadays, having a dedicated leveling system seems like a must-have for every di
 
 You can check your artcoins balance by typing `<prefix>balance` or `<prefix>level` to check your current level.
 
+***
+
 ## 2.) Adds a Fancy Welcomer
 Greets your new member with Annie's Welcome Banner. This will be sent to target channel of your choice.
 ### How to enable it
@@ -38,3 +40,17 @@ Greets your new member with Annie's Welcome Banner. This will be sent to target 
 2. Type the message you wanted to be displayed in the welcomer (tips: add `{{guild}}` to display the guild name and `{{user}}` to mention the joined user).
 
 ![Screenshot_9](https://user-images.githubusercontent.com/42025692/89285919-71fdc780-d67b-11ea-9674-b95e2bc5ba59.png)
+
+***
+
+## Describe what is your guild about
+
+Tell us what is your guild about, so we can provide better assistance and support that fits with your need.
+
+### Set your guild biodata:
+
+1. Type `<prefix>setguildbio <description>`
+
+2. Type `y` to confirm the change.
+
+![Screenshot_10](https://user-images.githubusercontent.com/42025692/89286475-7aa2cd80-d67c-11ea-9b1a-6e41d131b189.png)
