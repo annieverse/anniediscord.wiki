@@ -19,28 +19,28 @@ Greets your new member with Annie's Welcome Banner. This will be sent to target 
 
 * Type `<prefix>setconfig welcome_module`
 
-![Test](https://prnt.sc/ttr6fm)
+![Screenshot_1](https://user-images.githubusercontent.com/42025692/89285023-d9b31300-d679-11ea-9848-32db84bca373.png)
 
 * Type `true`
 
-![Test](https://prnt.sc/ttr7d0)
+![Screenshot_2](https://user-images.githubusercontent.com/42025692/89285094-f94a3b80-d679-11ea-8267-16f696d2fabe.png)
 
 ### How to set the greeting channel
 
 * Type `<prefix>setconfig welcome_channel`
 
-![Test](https://prnt.sc/ttrbiu)
+![Screenshot_3](https://user-images.githubusercontent.com/42025692/89285172-1bdc5480-d67a-11ea-967b-19426962d4d9.png)
 
 * Type the target channel by name/id/mention.
 
-![Test](https://prnt.sc/ttrcmr)
+![Screenshot_4](https://user-images.githubusercontent.com/42025692/89285213-2d256100-d67a-11ea-9e77-563f516bfcb4.png)
 
 ### How to customize the message
 
 * Type `<prefix>setconfig welcome_text`
 
-![Test](https://prnt.sc/ttr8g0)
+![Screenshot_5](https://user-images.githubusercontent.com/42025692/89285287-475f3f00-d67a-11ea-9374-3399608dc685.png)
 
 * Type the message you wanted to be displayed in the welcomer (tips: Adds `{{guild}}` to display the guild name and `{{user}}` to mention the joined user).
 
-![Test](https://prnt.sc/ttr9rk)
+![Screenshot_6](https://user-images.githubusercontent.com/42025692/89285357-65c53a80-d67a-11ea-9bb5-d54296d109b7.png)
