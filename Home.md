@@ -1,1 +1,4 @@
 Welcome to the anniediscord wiki!
+
+# [Bug Forms](https://github.com/klerikdust/anniediscord/wiki/Bug-Report)
+# [Enhancement Forms](https://github.com/klerikdust/anniediscord/wiki/Enhancement)
