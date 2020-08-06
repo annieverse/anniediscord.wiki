@@ -67,7 +67,7 @@ All logs are enabled by default for each guild.
 
 2. Type the target channel by name/id/mention.  
 
-![]()  
+![screenshot_11](https://user-images.githubusercontent.com/44589116/89489887-75777880-d779-11ea-9228-70dc1aa450c3.PNG)  
 
 ### How to enable log:  
 
@@ -75,4 +75,4 @@ All logs are enabled by default for each guild.
 
 2. Type `true`  
 
-![]()
+![screenshot_12](https://user-images.githubusercontent.com/44589116/89489938-92ac4700-d779-11ea-9133-bc687c63f967.PNG)
