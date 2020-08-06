@@ -65,7 +65,7 @@ All logs are enabled by default for each guild.
 
 1. Type `<prefix>config log_channel`  
 
-2. Type `724732289572929728`  
+2. Type the target channel by name/id/mention.  
 
 ![]()  
 
