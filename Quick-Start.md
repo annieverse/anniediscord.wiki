@@ -43,7 +43,7 @@ Greets your new member with Annie's Welcome Banner. This will be sent to target 
 
 ***
 
-## Describe what is your guild about
+## 3.) Describe what is your guild about
 
 Tell us what is your guild about, so we can provide better assistance and support that fits with your need.
 
@@ -57,7 +57,7 @@ Tell us what is your guild about, so we can provide better assistance and suppor
 
 ***
 
-## Want to control what logs you will receive.  
+## 4.) Want to control what logs you will receive.  
 
 All logs are enabled by default for each guild.  
 
