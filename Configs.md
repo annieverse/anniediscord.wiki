@@ -199,13 +199,13 @@ Below are the corresponding configuration settings by name and number followed b
 49.	featured_requirement = `number`
 50.	featured/trending_module = `true/false`
 51.	set_ranks = `Use <prefix>setranks command instead`
-52.	booster_color_list = `Use <prefix>setboostercolor`
+52.	booster_color_list = `a - (to remove) or + (to add) followed by role id, or @ like @admin would look like + 723968269496615014`
 53.	annoncement_channel = `channel id, name, or link like #general`
 54.	mute_role = `role id, name, or @ like @admin`
 55.	event_participant = `role id, name, or @ like @admin`
 56.	vip_artcoin_package = `number`
 57.	booster_color_messages = `channel id followed by a - (to remove) or + (to add) followed by role id or @ like @admin would look like 7239682694966435453 + 723968269496615014`
-58.	booster_colors = `object like {EMOJI_NAME = name EMOJI_ID = id ROLE = role id or @ like @admin}`
+58.	booster_colors = `Use <prefix>setboostercolor`
 59.	prefix = `any prefix you would like the bot to use`  
 
 ### What do each of these mean?  
