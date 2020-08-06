@@ -53,4 +53,26 @@ Tell us what is your guild about, so we can provide better assistance and suppor
 
 2. Type `y` to confirm the change.
 
-![Screenshot_10](https://user-images.githubusercontent.com/42025692/89286475-7aa2cd80-d67c-11ea-9b1a-6e41d131b189.png)
+![Screenshot_10](https://user-images.githubusercontent.com/42025692/89286475-7aa2cd80-d67c-11ea-9b1a-6e41d131b189.png)  
+
+***
+
+## Want to control what logs you will receive.  
+
+All logs are enabled by default for each guild.  
+
+### How to set your log channel:  
+
+1. Type `<prefix>config log_channel`  
+
+2. Type `724732289572929728`  
+
+![]()  
+
+### How to enable log:  
+
+1. Type `<prefix>config WANT_CUSTOM_LOGS`  
+
+2. Type `true`  
+
+![]()
