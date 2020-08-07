@@ -1,15 +1,13 @@
 Table of contents:
-* [Artsy](https://github.com/klerikdust/anniediscord/wiki/_new#artsy)  
-* [Developer](https://github.com/klerikdust/anniediscord/wiki/_new#developer)  
-* [Fun](https://github.com/klerikdust/anniediscord/wiki/_new#fun)  
+* [Artsy](https://github.com/klerikdust/anniediscord/wiki/_#artsy)  
+* [Fun](https://github.com/klerikdust/anniediscord/wiki/_#fun)  
 * [Manager](https://github.com/klerikdust/anniediscord/wiki/_new#manager)  
-* [Moderation](https://github.com/klerikdust/anniediscord/wiki/_new#moderation)  
-* [Modmail](https://github.com/klerikdust/anniediscord/wiki/_new#modmail)  
-* [Server](https://github.com/klerikdust/anniediscord/wiki/_new#server)  
-* [Shop](https://github.com/klerikdust/anniediscord/wiki/_new#shop)  
-* [User](https://github.com/klerikdust/anniediscord/wiki/_new#user)  
-* [Social](https://github.com/klerikdust/anniediscord/wiki/_new#social)  
-* [System](https://github.com/klerikdust/anniediscord/wiki/_new#system)  
+* [Moderation](https://github.com/klerikdust/anniediscord/wiki/_#moderation)  
+* [Server](https://github.com/klerikdust/anniediscord/wiki/_#server)  
+* [Shop](https://github.com/klerikdust/anniediscord/wiki/_#shop)  
+* [User](https://github.com/klerikdust/anniediscord/wiki/_#user)  
+* [Social](https://github.com/klerikdust/anniediscord/wiki/_#social)  
+* [System](https://github.com/klerikdust/anniediscord/wiki/_#system)  
 > The symbol, `>`, will be used to reference the prefix that must go in front of any command.    
 
 > On a command usage line the symbols `<>`, indicate when a parameter is required.
