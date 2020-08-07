@@ -15,13 +15,55 @@ Table of contents:
 > On a command usage line the symbols `<>`, indicate when a parameter is required.
 
 # Artsy  
+### Pixiv
 Fetching image from pixiv.  
 `USAGE: >pixiv <SearchKeyword>(Optional)`
-# Developer  
 
 # Fun  
+### Ask
+You can ask any question and Annie will answer you.  
+`USAGE: >ask <Message>`
+
+### Cat
+Displays a random picture of a cat. 
+`USAGE: >cat`
+
+### Choose
+I'll try to pick any options you give!  
+`USAGE: >choose <OptionsToPick>(Separate options by comma, and, or)`
+
+### Flipcoin
+Flips a coin.  
+`USAGE: >flipcoin`
+
+### Fox
+Displays a random picture of a fox.  
+`USAGE: >fox`
+
+### Hug
+Displays a random gif of a hug.  
+`USAGE: >hug <User>(Optional)`
+
+### Panda
+Displays a random image of a panda.  
+`USAGE: >panda`
+
+### Pat
+Displays a random gif of a pat.  
+`USAGE: >pat <User>(Optional)`
+
+### Rolldice
+Retrieves a random roll.  
+`USAGE: >rolldice <AmountOfDice>`
+
+### Say
+Talk through bot.  
+`USAGE: >say <Message>`
 
 # Manager  
+### SetConfig
+Manage custom configurations for the current guild.  
+USAGE: >setconfig <ModuleCode>
 
 # Moderation  
 
