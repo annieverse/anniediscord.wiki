@@ -63,7 +63,7 @@ Talk through bot.
 # Manager  
 ### SetConfig
 Manage custom configurations for the current guild.  
-USAGE: >setconfig <ModuleCode>
+`USAGE: >setconfig <ModuleCode>`
 
 ### SetGuildBio
 Update existing guild bio to a custom bio of your choice.   
@@ -94,34 +94,74 @@ Edit and customize role-ranking system in your guild.
 `USAGE: >setranks`
 
 # Moderation  
+### AddRole
+Adds role to specific user.  
+`USAGE: >addrole <User>`
 
-# modmail  
+### Ban
+Ban a user permanently from guild.  
+`USAGE: >ban <User>`
+
+### Mail
+Sends a direct message to specified user.  
+`USAGE: >mail <User>`
+
+### Mute
+Mutes a user.  
+`USAGE: >mute <User>`
+
+### Prune
+Deletes up to 100 messages.  
+`USAGE: >prune <Amount>`
+
+### RemoveRole
+Removes role from a specific user.  
+`USAGE: >removerole <User>`
+
+### Strike
+Gives user a strike point.  
+`USAGE: >strike <User>`
+
+### Unmute
+Unmutes a user.  
+`USAGE: >unmute <User>`
+
+### EndEvent
+Takes all expired event ticket from participants.  
+`USAGE: >eventend`
 
 # Server  
-### joinEvent  
+### JoinEvent
 AAU's Exclusive Command. 250 Artcoins fee will be deducted once joined the server event.  
 `USAGE: >join`
-### leaderboard  
-Displays server-specific leaderboard.  
-`USAGE: >lb`  
-### screenshare  
-Gives a link to screen share in the server.  
-`USAGE: >screenshare`  
-### serverInfo
+
+### Leaderboard
+Displays guild-specific leaderboard.  
+`USAGE: >lb`
+
+### Screenshare
+Gives a link to screen share in the guild.  
+`USAGE: >screenshare`
+
+### ServerInfo
 Displays info about the server.  
-`USAGE: >serverinfo`  
+`USAGE: >serverinfo`
+
 # Shop  
-### buy  
+### Buy  
 Buy any purchasable items in our shop!  
 `USAGE: >buy <ItemID/ItemName>`
+
 ### convertArtcoins  
-Converts Artcoins into EXP at the rate of 1:8.  
+Converts Artcoins into EXP at the rate of **1:8**.  
 `USAGE: >cartcoin <Amount>`
-### gacha  
+
+### Gacha  
 Opens a Lucky Ticket and wins various exclusive rewards such as covers, badges, gifts, and even 5-star cards!  
 `USAGE: >gacha <Amount>`
-### shop
-Buy any purchasable items in our shop!  
+
+### Shop
+Displays various purchasable items in Annie's Global Shop.
 `USAGE: >shop`
 # User  
 
