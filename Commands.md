@@ -65,6 +65,34 @@ Talk through bot.
 Manage custom configurations for the current guild.  
 USAGE: >setconfig <ModuleCode>
 
+### SetGuildBio
+Update existing guild bio to a custom bio of your choice.   
+`USAGE: >setguildbio <bio>`
+
+### SetProfile
+Edit and customize your profile decorations such as covers, stickers, badges, etc.  
+`USAGE: >setprofile <decorationType>`
+
+### SetProfileDescription
+Set user's profile bio/description.  
+`USAGE: >setbio <Message>`
+
+### SetRelationship
+Edit and customize your relationship trees.  
+`USAGE: >setrelation`
+
+### SetSocialMedia
+Registering your social media account.  
+`USAGE: >setsocialmedia <AccountURL>`
+
+### SetBoosterColor
+Edit and customize booster roles in your guild.  
+`USAGE: >setboostercolor`
+
+### SetRank
+Edit and customize role-ranking system in your guild.  
+`USAGE: >setranks`
+
 # Moderation  
 
 # modmail  
