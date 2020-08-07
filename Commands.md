@@ -152,7 +152,7 @@ Displays info about the server.
 Buy any purchasable items in our shop!  
 `USAGE: >buy <ItemID/ItemName>`
 
-### convertArtcoins  
+### ConvertArtcoins  
 Converts Artcoins into EXP at the rate of **1:8**.  
 `USAGE: >cartcoin <Amount>`
 
@@ -161,30 +161,79 @@ Opens a Lucky Ticket and wins various exclusive rewards such as covers, badges, 
 `USAGE: >gacha <Amount>`
 
 ### Shop
-Displays various purchasable items in Annie's Global Shop.
+Displays various purchasable items in Annie's Global Shop.  
 `USAGE: >shop`
 # User  
+### Daily
+Claims free artcoins everyday. You can also help claiming your friend's dailies.  
+`USAGE: >daily <User>(Optional)`
+
+### Avatar
+Displays user's avatar.  
+`USAGE: >avatar <User>(Optional)`
+
+### Balance
+Displays user's current balance.  
+`USAGE: >balance <User>(Optional)`
+
+### CardCollection
+Display yours or someones collected cards.  
+`USAGE: >cardcollection <User>(Optional)`
+
+### Inventory
+Displays all items in your inventory.  
+`USAGE: >inventory <User>(Optional)`
+
+### Level
+Displays your current exp, level and rank.  
+`USAGE: >level <User>(Optional)`
+
+### Post
+Displays your recently posted art.  
+`USAGE: >post <User>(Optional)`
+
+### Profile
+Displays your profile card, including badges and other statistics. 
+`USAGE: >profile <User>(Optional)`
+
+### Relationship
+Displays user's relationship trees.  
+`USAGE: >relationship <user>(Optional)`
+
+### SwitchingTheme
+Theme switcher if you owned multiple themes.  
+`USAGE: >theme <Night/Day>`
+
+### UseCapsule
+Eats power capsules you owned and gives you a quite amount of EXP in return.  
+`USAGE: >usecapsule <Amount>`
 
 # Social  
-### gift  
+### Gift  
 Send gifts to your friends! They will receive 1 reputation point for each gift you send.  
 `USAGE: >gift <User>`
-### pay  
+
+### Pay  
 Share artcoins with your friends!  
-`USAGE: >pay <User>`  
-### rep  
+`USAGE: >pay <User>` 
+ 
+### Rep  
 Gives a reputation point to a user. Once a day.  
 `USAGE: >rep <User>`  
+
 # System  
-### help  
-Displaying all the available commands. Complete with the usage.  
+### Help  
+Displaying all the available commands. Complete with the usage and its permission level.  
 `USAGE: >help <Category/CommandName>(Optional)`  
-### invite  
-Generates Server & Bot invitation link.  
-`USAGE: >invite <Bot>(Optional)`  
-### ping  
+
+### Invite  
+Generates Guild & Bot invitation link.  
+`USAGE: >invite`  
+
+### Ping  
 Output bot's latency.  
 `USAGE: >ping`  
-### systemStatus  
-Gives info about the current bot performance.  
+
+### SystemStatus  
+Displays info about the current bot performance.  
 `USAGE: >stats`
