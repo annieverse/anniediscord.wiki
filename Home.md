@@ -4,3 +4,4 @@ Welcome to the anniediscord wiki!
 ### [Enhancement Forms](https://github.com/klerikdust/anniediscord/wiki/Enhancement)  
 ### [Commands](https://github.com/klerikdust/anniediscord/wiki/Commands)  
 ### [Configurations](https://github.com/klerikdust/anniediscord/wiki/Configs)
+### [Developer Docs - UI](https://github.com/klerikdust/anniediscord/wiki/DevdocsUI)
