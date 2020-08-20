@@ -125,8 +125,8 @@ Here are what the settings are set to by default for each server:
 42.	post_heart_module
 43.	nitro_role
 44.	nitro_notifications
-45.     xp_module
-46.     level_up_message
+45.	xp_module
+46.	level_up_message
 47.	featured_requirement
 48.	featured_trending_module
 49.	set_ranks
@@ -139,8 +139,9 @@ Here are what the settings are set to by default for each server:
 56.	booster_colors
 57.	nitro_role_color_changer
 58.	prefix  
-59.     messageGuildInvite
+59.	messageGuildInvite
 
+[TOP](https://github.com/klerikdust/anniediscord/wiki/Configs/_edit#what-do-i-allow-you-to-customize)
 ***
 
 ## How do you set the value  
@@ -192,8 +193,8 @@ Below are the corresponding configuration settings by name and number followed b
 42.	post_heart_module = `true/false`
 43.	nitro_role = `role id, name, or @ like @admin`
 44.	nitro_notifications = `true/false`
-45.     xp_module = `true/false`
-46.     level_up_message = `true/false`
+45.	xp_module = `true/false`
+46.	level_up_message = `true/false`
 47.	featured_requirement = `number`
 48.	featured/trending_module = `true/false`
 49.	set_ranks = `Use <prefix>setranks command instead`
@@ -206,7 +207,7 @@ Below are the corresponding configuration settings by name and number followed b
 56.	booster_colors = `Use <prefix>setboostercolor`
 57.	nitro_role_color_changer = `true/false`
 58.	prefix = `any prefix you would like the bot to use`  
-59.     messageGuildInvite = `invite`
+59.	messageGuildInvite = `invite`
 
 ### What do each of these mean?  
 
@@ -220,4 +221,6 @@ Below are the corresponding configuration settings by name and number followed b
 * `a - (to remove) or + (to add) followed by channel id or link like #general` means you enter in the following format <+ or -> <channel target> 
 * `a - (to remove) or + (to add) followed by role id or @ like @admin would look like + 723968269496615014` means you enter in the following format <+ or -> <role target> 
 * `text` means you have the freedom to type anything you want.
-* `messageGuildInvite` means an invite link
+* `messageGuildInvite` means an invite link  
+  
+[TOP](https://github.com/klerikdust/anniediscord/wiki/Configs/_edit#what-do-i-allow-you-to-customize)
