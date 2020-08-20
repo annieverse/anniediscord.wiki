@@ -72,6 +72,7 @@ Here are what the settings are set to by default for each server:
 * booster_colors = []
 * nitro_role_color_changer = false
 * prefix = process.env.PREFIX || `>`  
+* messageGuildInvite = null
 
 ***
 
@@ -134,6 +135,7 @@ Here are what the settings are set to by default for each server:
 54.	booster_colors
 55.	nitro_role_color_changer
 56.	prefix  
+59.     messageGuildInvite
 
 ***
 
@@ -198,6 +200,7 @@ Below are the corresponding configuration settings by name and number followed b
 54.	booster_color_messages = `channel id followed by a - (to remove) or + (to add) followed by role id or @ like @admin would look like 7239682694966435453 + 723968269496615014`
 55.	booster_colors = `Use <prefix>setboostercolor`
 56.	prefix = `any prefix you would like the bot to use`  
+59.     messageGuildInvite = `invite`
 
 ### What do each of these mean?  
 
@@ -211,3 +214,4 @@ Below are the corresponding configuration settings by name and number followed b
 * `a - (to remove) or + (to add) followed by channel id or link like #general` means you enter in the following format <+ or -> <channel target> 
 * `a - (to remove) or + (to add) followed by role id or @ like @admin would look like + 723968269496615014` means you enter in the following format <+ or -> <role target> 
 * `text` means you have the freedom to type anything you want.
+* `messageGuildInvite` means an invite link
