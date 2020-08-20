@@ -76,6 +76,7 @@ Here are what the settings are set to by default for each server:
 * prefix = process.env.PREFIX || `>`  
 * messageGuildInvite = null
 
+[TOP](https://github.com/klerikdust/anniediscord/wiki/Configs#what-do-i-allow-you-to-customize)
 ***
 
 ## Configuration setting names and the corresponding number  
@@ -141,7 +142,7 @@ Here are what the settings are set to by default for each server:
 58.	prefix  
 59.	messageGuildInvite
 
-[TOP](https://github.com/klerikdust/anniediscord/wiki/Configs/_edit#what-do-i-allow-you-to-customize)
+[TOP](https://github.com/klerikdust/anniediscord/wiki/Configs#what-do-i-allow-you-to-customize)
 ***
 
 ## How do you set the value  
@@ -223,4 +224,4 @@ Below are the corresponding configuration settings by name and number followed b
 * `text` means you have the freedom to type anything you want.
 * `messageGuildInvite` means an invite link  
   
-[TOP](https://github.com/klerikdust/anniediscord/wiki/Configs/_edit#what-do-i-allow-you-to-customize)
+[TOP](https://github.com/klerikdust/anniediscord/wiki/Configs#what-do-i-allow-you-to-customize)
