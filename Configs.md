@@ -1,6 +1,6 @@
 # What do I allow you to customize?
 
-There are actually a lot of configurations each server can control. The way you set a setting is by using the `<prefix>config` command. Then specifying which configuration setting you would like to set by its name or corresponding number. This would look like `<prefix>config prefix` or `<prefix>config 59`.
+There are actually a lot of configurations each server can control. The way you set a setting is by using the `<prefix>config` command. Then specifying which configuration setting you would like to set by its name or corresponding number. This would look like `<prefix>config prefix` or `<prefix>config 58`.
 
 * [Default Configuration settings](https://github.com/klerikdust/anniediscord/wiki/_new#default-ranks)
 * [Configuration setting names and the corresponding number](https://github.com/klerikdust/anniediscord/wiki/_new#configuration-setting-names-and-the-corresponding-number)
