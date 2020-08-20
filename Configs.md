@@ -60,8 +60,11 @@ Here are what the settings are set to by default for each server:
 * post_heart_module = false
 * nitro_role = null
 * nitro_notifications = true
+* nitro_role_color_changer = false
+* xp_module = true
+* level_up_message = true
 * featured_requirement = 10
-* featured_trending_module = false
+* featured/trending_module = false
 * set_ranks = []
 * booster_color_list = []
 * annoncement_channel = null
@@ -70,7 +73,6 @@ Here are what the settings are set to by default for each server:
 * vip_artcoin_package = 10000
 * booster_color_messages = []
 * booster_colors = []
-* nitro_role_color_changer = false
 * prefix = process.env.PREFIX || `>`  
 * messageGuildInvite = null
 
@@ -123,18 +125,20 @@ Here are what the settings are set to by default for each server:
 42.	post_heart_module
 43.	nitro_role
 44.	nitro_notifications
-45.	featured_requirement
-46.	featured_trending_module
-47.	set_ranks
-48.	booster_color_list
-49.	annoncement_channel
-50.	mute_role
-51.	event_participant
-52.	vip_artcoin_package
-53.	booster_color_messages
-54.	booster_colors
-55.	nitro_role_color_changer
-56.	prefix  
+45.     xp_module
+46.     level_up_message
+47.	featured_requirement
+48.	featured_trending_module
+49.	set_ranks
+50.	booster_color_list
+51.	annoncement_channel
+52.	mute_role
+53.	event_participant
+54.	vip_artcoin_package
+55.	booster_color_messages
+56.	booster_colors
+57.	nitro_role_color_changer
+58.	prefix  
 59.     messageGuildInvite
 
 ***
@@ -188,18 +192,20 @@ Below are the corresponding configuration settings by name and number followed b
 42.	post_heart_module = `true/false`
 43.	nitro_role = `role id, name, or @ like @admin`
 44.	nitro_notifications = `true/false`
-45.	nitro_role_color_changer = `true/false`
-46.	featured_requirement = `number`
-47.	featured/trending_module = `true/false`
-48.	set_ranks = `Use <prefix>setranks command instead`
-49.	booster_color_list = `a - (to remove) or + (to add) followed by role id, or @ like @admin would look like + 723968269496615014`
-50.	annoncement_channel = `channel id, name, or link like #general`
-51.	mute_role = `role id, name, or @ like @admin`
-52.	event_participant = `role id, name, or @ like @admin`
-53.	vip_artcoin_package = `number`
-54.	booster_color_messages = `channel id followed by a - (to remove) or + (to add) followed by role id or @ like @admin would look like 7239682694966435453 + 723968269496615014`
-55.	booster_colors = `Use <prefix>setboostercolor`
-56.	prefix = `any prefix you would like the bot to use`  
+45.     xp_module = `true/false`
+46.     level_up_message = `true/false`
+47.	featured_requirement = `number`
+48.	featured/trending_module = `true/false`
+49.	set_ranks = `Use <prefix>setranks command instead`
+50.	booster_color_list = `a - (to remove) or + (to add) followed by role id, or @ like @admin would look like + 723968269496615014`
+51.	annoncement_channel = `channel id, name, or link like #general`
+52.	mute_role = `role id, name, or @ like @admin`
+53.	event_participant = `role id, name, or @ like @admin`
+54.	vip_artcoin_package = `number`
+55.	booster_color_messages = `channel id followed by a - (to remove) or + (to add) followed by role id or @ like @admin would look like 7239682694966435453 + 723968269496615014`
+56.	booster_colors = `Use <prefix>setboostercolor`
+57.	nitro_role_color_changer = `true/false`
+58.	prefix = `any prefix you would like the bot to use`  
 59.     messageGuildInvite = `invite`
 
 ### What do each of these mean?  
