@@ -19,27 +19,23 @@ You can check your artcoins balance by typing `<prefix>balance` or `<prefix>leve
 Greets your new member with Annie's Welcome Banner. This will be sent to target channel of your choice.
 ### How to enable it
 
-1. Type `<prefix>setconfig welcome_module`
+1. Type `<prefix>setwelcomer enable`
 
-2. Type `true`
-
-![Screenshot_7](https://user-images.githubusercontent.com/42025692/89285746-22b79700-d67b-11ea-9cf8-8435da7fa34f.png)
+![image](https://user-images.githubusercontent.com/42025692/94184892-ca5c8300-fece-11ea-8881-2706c88d9338.png)
 
 ### How to set the greeting channel
 
-1. Type `<prefix>setconfig welcome_channel`
+1. Type `<prefix>setwelcomer channel <targetChannel(name/id/mention)>`
 
-2. Type the target channel by name/id/mention.
-
-![Screenshot_8](https://user-images.githubusercontent.com/42025692/89285833-48dd3700-d67b-11ea-9b53-124a66e3a71c.png)
+![image](https://user-images.githubusercontent.com/42025692/94185139-21faee80-fecf-11ea-9c31-3dc8d2ad1c7f.png)
 
 ### How to customize the message
 
-1. Type `<prefix>setconfig welcome_text`
+1. Type `<prefix>setwelcomer text <writeYourFancyGreetingHere!>`
 
-2. Type the message you wanted to be displayed in the welcomer (tips: add `{{guild}}` to display the guild name and `{{user}}` to mention the joined user).
+> Tips: Include `{{guild}}` in your greeting text to display the guild name and `{{user}}` to mention the joined user.
 
-![Screenshot_9](https://user-images.githubusercontent.com/42025692/89285919-71fdc780-d67b-11ea-9674-b95e2bc5ba59.png)
+![image](https://user-images.githubusercontent.com/42025692/94185523-933aa180-fecf-11ea-9567-d744a64ec7b0.png)
 
 ***
 
@@ -53,7 +49,7 @@ Tell us what is your guild about, so we can provide better assistance and suppor
 
 2. Type `y` to confirm the change.
 
-![Screenshot_10](https://user-images.githubusercontent.com/42025692/89286475-7aa2cd80-d67c-11ea-9b1a-6e41d131b189.png)  
+![image](https://user-images.githubusercontent.com/42025692/94185846-0b08cc00-fed0-11ea-80b7-c92d1d937bc6.png)
 
 ***
 
@@ -80,7 +76,7 @@ All logs are enabled by default for each guild.
 *** 
 ## 5.) Enable post collection and likes  
 
-Have Annie, like posts when posted in specified channels and allow for other members to add likes as well. These likes contribute to the fame leaderboard.  
+Have Annie, like posts when posted in specified channels and allow for other members to add likes as well. These likes contribute to the fame leader board.  
 
 ### How to enable the settings  
 
