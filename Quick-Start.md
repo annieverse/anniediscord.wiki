@@ -53,43 +53,18 @@ Tell us what is your guild about, so we can provide better assistance and suppor
 
 ***
 
-## 4.) Want to control what logs you will receive.  
+## 4.) Logs your guild activities.    
 
-All logs are enabled by default for each guild.  
+### How to enable the Logs Feature:  
 
-### How to set your log channel:  
+1. Type `<prefix>setlog enable`
+  
+![image](https://user-images.githubusercontent.com/42025692/99293642-81dd9800-2875-11eb-8866-a4fd7c74d207.png)
 
-1. Type `<prefix>config log_channel`  
+### How to set the Logs Channel
 
-2. Type the target channel by name/id/mention.  
+1. Type `<prefix>setlog channel <channelID/channelTag/channelName>`
 
-![screenshot_11](https://user-images.githubusercontent.com/44589116/89489887-75777880-d779-11ea-9228-70dc1aa450c3.PNG)  
-
-### How to enable log:  
-
-1. Type `<prefix>config WANT_CUSTOM_LOGS`  
-
-2. Type `true`  
-
-![screenshot_12](https://user-images.githubusercontent.com/44589116/89489938-92ac4700-d779-11ea-9133-bc687c63f967.PNG)  
+![image](https://user-images.githubusercontent.com/42025692/99293814-bcdfcb80-2875-11eb-92a7-eddbdf7186ee.png) 
 
 *** 
-## 5.) Enable post collection and likes  
-
-Have Annie, like posts when posted in specified channels and allow for other members to add likes as well. These likes contribute to the fame leader board.  
-
-### How to enable the settings  
-
-1. Type `<prefix>config post_heart_module`  
-
-2. Type `true`  
-
-3. Type `<prefix>config post_collect_channels`  
-
-4. Type `+ <channel target by Link or id>`
-(link is like #general)  
-
-5. Repeat steps 3 and 4 until you have added all of your channels you would like to.
-
-![screenshot_12](https://user-images.githubusercontent.com/44589116/89718170-eb066300-d98a-11ea-8cd0-cdf0a75c92bc.PNG)  
-![screenshot_13](https://user-images.githubusercontent.com/44589116/89718169-ea6dcc80-d98a-11ea-9e0b-d36018a2d139.PNG)
