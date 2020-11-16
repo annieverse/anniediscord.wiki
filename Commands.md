@@ -1,12 +1,8 @@
 Table of contents:
 * [Artsy](https://github.com/klerikdust/anniediscord/wiki/Commands#artsy)  
 * [Fun](https://github.com/klerikdust/anniediscord/wiki/Commands#fun)  
-* [Manager](https://github.com/klerikdust/anniediscord/wiki/Commands#manager)  
-* [Moderation](https://github.com/klerikdust/anniediscord/wiki/Commands#moderation)  
-* [Server](https://github.com/klerikdust/anniediscord/wiki/Commands#server)  
-* [Shop](https://github.com/klerikdust/anniediscord/wiki/Commands#shop)  
+* [Settings](https://github.com/klerikdust/anniediscord/wiki/Commands#settings)  
 * [User](https://github.com/klerikdust/anniediscord/wiki/Commands#user)  
-* [Social](https://github.com/klerikdust/anniediscord/wiki/Commands#social)  
 * [System](https://github.com/klerikdust/anniediscord/wiki/Commands#system)  
 > The symbol, `>`, will be used to reference the prefix that must go in front of any command.    
 
@@ -17,59 +13,47 @@ Table of contents:
 Fetching image from pixiv.  
 `USAGE: >pixiv <SearchKeyword>(Optional)`
 
+### Face Generator
+AI-Generated Anime Face provided by Gwern@TWDNE.  
+`USAGE: >facegen`
+
 # Fun  
 ### Ask
 You can ask any question and Annie will answer you.  
 `USAGE: >ask <Message>`
 
-### Cat
-Displays a random picture of a cat. 
-`USAGE: >cat`
-
 ### Choose
 I'll try to pick any options you give!  
 `USAGE: >choose <OptionsToPick>(Separate options by comma, and, or)`
-
-### Flipcoin
-Flips a coin.  
-`USAGE: >flipcoin`
-
-### Fox
-Displays a random picture of a fox.  
-`USAGE: >fox`
 
 ### Hug
 Displays a random gif of a hug.  
 `USAGE: >hug <User>(Optional)`
 
-### Panda
-Displays a random image of a panda.  
-`USAGE: >panda`
-
 ### Pat
 Displays a random gif of a pat.  
 `USAGE: >pat <User>(Optional)`
-
-### Rolldice
-Retrieves a random roll.  
-`USAGE: >rolldice <AmountOfDice>`
 
 ### Say
 Talk through bot.  
 `USAGE: >say <Message>`
 
-# Manager  
-### SetConfig
-Manage custom configurations for the current guild.  
-`USAGE: >setconfig <ModuleCode>`
+# Settings
+### SetCover
+Setting up your profile cover.  
+`USAGE: >setcover <coverName/coverID>`
 
+### SetExp
+Enable or disable EXP Leveling System for this guild.  
+`USAGE: >setexp <enable/disable>`
+
+### SetLevelUpMessage
+Enable or disable level-up message module for this guild.  
+`USAGE: >setlvlupmsg <enable/disable>`
+  
 ### SetGuildBio
 Update existing guild bio to a custom bio of your choice.   
 `USAGE: >setguildbio <bio>`
-
-### SetProfile
-Edit and customize your profile decorations such as covers, stickers, badges, etc.  
-`USAGE: >setprofile <decorationType>`
 
 ### SetProfileDescription
 Set user's profile bio/description.  
@@ -79,73 +63,19 @@ Set user's profile bio/description.
 Edit and customize your relationship trees.  
 `USAGE: >setrelation`
 
-### SetSocialMedia
-Registering your social media account.  
-`USAGE: >setsocialmedia <AccountURL>`
-
-### SetBoosterColor
-Edit and customize booster roles in your guild.  
-`USAGE: >setboostercolor`
-
 ### SetRank
 Edit and customize role-ranking system in your guild.  
 `USAGE: >setranks`
 
-# Moderation  
-### AddRole
-Adds role to specific user.  
-`USAGE: >addrole <User>`
+### SetTheme
+Switch your profile theme to Light or Dark.  
+`USAGE: >theme <light/dark>`
 
-### Ban
-Ban a user permanently from guild.  
-`USAGE: >ban <User>`
+# User  
+### Daily
+Claims free artcoins everyday. You can also help claiming your friend's dailies.  
+`USAGE: >daily <User>(Optional)`
 
-### Mail
-Sends a direct message to specified user.  
-`USAGE: >mail <User>`
-
-### Mute
-Mutes a user.  
-`USAGE: >mute <User>`
-
-### Prune
-Deletes up to 100 messages.  
-`USAGE: >prune <Amount>`
-
-### RemoveRole
-Removes role from a specific user.  
-`USAGE: >removerole <User>`
-
-### Strike
-Gives user a strike point.  
-`USAGE: >strike <User>`
-
-### Unmute
-Unmutes a user.  
-`USAGE: >unmute <User>`
-
-### EndEvent
-Takes all expired event ticket from participants.  
-`USAGE: >eventend`
-
-# Server  
-### JoinEvent
-AAU's Exclusive Command. 250 Artcoins fee will be deducted once joined the server event.  
-`USAGE: >join`
-
-### Leaderboard
-Displays guild-specific leaderboard.  
-`USAGE: >lb`
-
-### Screenshare
-Gives a link to screen share in the guild.  
-`USAGE: >screenshare`
-
-### ServerInfo
-Displays info about the server.  
-`USAGE: >serverinfo`
-
-# Shop  
 ### Buy  
 Buy any purchasable items in our shop!  
 `USAGE: >buy <ItemID/ItemName>`
@@ -161,10 +91,6 @@ Opens a Lucky Ticket and wins various exclusive rewards such as covers, badges, 
 ### Shop
 Displays various purchasable items in Annie's Global Shop.  
 `USAGE: >shop`
-# User  
-### Daily
-Claims free artcoins everyday. You can also help claiming your friend's dailies.  
-`USAGE: >daily <User>(Optional)`
 
 ### Avatar
 Displays user's avatar.  
@@ -176,37 +102,28 @@ Displays user's current balance.
 
 ### CardCollection
 Display yours or someones collected cards.  
-`USAGE: >cardcollection <User>(Optional)`
+`USAGE: >cc <User>(Optional)`
 
 ### Inventory
 Displays all items in your inventory.  
 `USAGE: >inventory <User>(Optional)`
 
+### Leaderboard
+Displays guild-specific leaderboard.  
+`USAGE: >lb`
+
 ### Level
 Displays your current exp, level and rank.  
 `USAGE: >level <User>(Optional)`
 
-### Post
-Displays your recently posted art.  
-`USAGE: >post <User>(Optional)`
-
 ### Profile
-Displays your profile card, including badges and other statistics. 
+Displays your profile card, including badges and other statistics.  
 `USAGE: >profile <User>(Optional)`
 
 ### Relationship
 Displays user's relationship trees.  
 `USAGE: >relationship <user>(Optional)`
 
-### SwitchingTheme
-Theme switcher if you owned multiple themes.  
-`USAGE: >theme <Night/Day>`
-
-### UseCapsule
-Eats power capsules you owned and gives you a quite amount of EXP in return.  
-`USAGE: >usecapsule <Amount>`
-
-# Social  
 ### Gift  
 Send gifts to your friends! They will receive 1 reputation point for each gift you send.  
 `USAGE: >gift <User>`
@@ -216,22 +133,34 @@ Share artcoins with your friends!
 `USAGE: >pay <User>` 
  
 ### Rep  
-Gives a reputation point to a user. Once a day.  
+Gives a reputation point to a user. Once a day.   
 `USAGE: >rep <User>`  
 
-# System  
+# System
+### Affiliates
+List of servers that supporting the development of Annie.  
+`USAGE: >affiliate`  
+  
 ### Help  
 Displaying all the available commands. Complete with the usage and its permission level.  
-`USAGE: >help <Category/CommandName>(Optional)`  
+`USAGE: >help <CommandName>(Optional)`  
 
 ### Invite  
 Generates Guild & Bot invitation link.  
 `USAGE: >invite`  
 
+### ServerInfo
+Displays info about the server.  
+`USAGE: >serverinfo`
+
 ### Ping  
 Output bot's latency.  
 `USAGE: >ping`  
 
-### SystemStatus  
-Displays info about the current bot performance.  
+### SystemStatus
+Displays the current state of Annie.  
 `USAGE: >stats`
+
+### Vote
+Upvote Annie and get the reward!  
+`USAGE: >vote`
